@@ -1,0 +1,6 @@
+login_qr*.png
+recover.log
+checkin.log
+credentials.json.bak
+__pycache__/
+*.pyc
